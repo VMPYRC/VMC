@@ -168,19 +168,21 @@
 
 - Vanilla recipes that can now be un-crafted
 
-| Input             | Output           |
-|:------------------|:-----------------|
-| 1 Amethyst Block  | 4 Amethyst Shard |
-| 1 Block of Quartz | 4 Nether Quartz  |
-| 1 Bricks (Block)  | 4 Brick          |
-| 1 Clay (Block)    | 4 Clay Ball      |
-| 1 Glowstone       | 4 Glowstone Dust |
-| 1 Honeycomb Block | 4 Honeycomb      |
-| 1 Magma Block     | 4 Magma Cream    |
-| 1 Melon           | 9 Melon Slice    |
-| 1 Nether Bricks   | 4 Nether Brick   |
-| 3 Bone Meal       | 1 Bone           |
-| 4 Straw Bed       | 3 Hay Block      |
+| Input              | Output            |
+|--------------------|-------------------|
+| 1 Amethyst Block   | 4 Amethyst Shard  |
+| 1 Block of Quartz  | 4 Nether Quartz   |
+| 1 Bricks (Block)   | 4 Brick           |
+| 1 Clay (Block)     | 4 Clay Ball       |
+| 1 Glowstone        | 4 Glowstone Dust  |
+| 1 Honeycomb Block  | 4 Honeycomb       |
+| 1 Magma Block      | 4 Magma Cream     |
+| 1 Melon            | 9 Melon Slice     |
+| 1 Nether Bricks    | 4 Nether Brick    |
+| 3 Bone Meal        | 1 Bone            |
+| 4 Straw Bed        | 3 Hay Block       |
+| 3 Moss Carpet      | 2 Moss Block      |
+| 3 Pale Moss Carpet | 2 Pale Moss Block |
 
 ### Wool
 
