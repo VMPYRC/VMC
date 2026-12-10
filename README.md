@@ -10,12 +10,23 @@
 
 ## Resource Pack
 
-- Full white texture for:
-  - Glass
-  - Glass Pane
-  - Ladder
-  - Pearlescent Froglight
-  - All Wooden Signs
-  - All Wooden Signs (Hanging)
+Full white texture for:
 
-![](VMC_RP.gif)
+- Glass
+- Glass Pane
+- Ladder
+- Pearlescent Froglight
+- Wooden Signs + Hanging Wooden Signs
+  1. Acacia
+  2. Bamboo
+  3. Birch
+  4. Cherry
+  5. Crimson
+  6. Dark Oak
+  7. Jungle
+  8. Mangrove
+  9. Oak
+  10. Pale Oak
+  11. Spruce
+  12. Warped
+
