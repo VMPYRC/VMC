@@ -1,0 +1,13 @@
+{
+	"type": "crafting_shapeless",
+	"group": "moss",
+	"ingredients": [
+		"moss_carpet",
+		"moss_carpet",
+		"moss_carpet"
+	],
+	"result": {
+		"id": "moss_block",
+		"count": 2
+	}
+}
