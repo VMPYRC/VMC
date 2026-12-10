@@ -1,0 +1,13 @@
+{
+	"type": "crafting_shapeless",
+	"ingredients": [
+		"straw_bed",
+		"straw_bed",
+		"straw_bed",
+		"straw_bed"
+	],
+	"result": {
+		"id": "hay_block",
+		"count": 3
+	}
+}
