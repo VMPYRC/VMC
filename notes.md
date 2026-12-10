@@ -3,9 +3,9 @@
 ## Extract Minecraft Files
 
 1. `.minecraft\versions\`
-2. Open the folder of the version you want to modify (Example: `1.21.8`)
-3. Right-click the `.jar` file (Example: `1.21.8.jar`)
-4. Extract to a separate folder
+2. Open the folder of the version you want to modify (Example folder: `26.4`)
+3. Right-click the `.jar` file (Example: `26.4.jar`)
+4. Extract the `.jar` file to a separate folder
 
 ## Create your own crafting recipe (Datapack)
 
@@ -15,7 +15,7 @@
 4. Place in appropriate folder
 5. Add to .zip file: `data` folder, `pack.png`, and `pack.mcmeta`
 6. Place .zip file in your save game's `datapacks` folder
-7. After extracting Minecraft files, recipes can be found at `1.21.8\data\minecraft\recipe`
+7. After extracting Minecraft files, recipes can be found at `26.4\data\minecraft\recipe`
 
 ## Create your own resource pack
 
