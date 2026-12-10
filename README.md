@@ -17,16 +17,17 @@ Full white texture for:
 - Ladder
 - Pearlescent Froglight
 - Wooden Signs + Hanging Wooden Signs
-  1. Acacia
-  2. Bamboo
-  3. Birch
-  4. Cherry
-  5. Crimson
-  6. Dark Oak
-  7. Jungle
-  8. Mangrove
-  9. Oak
-  10. Pale Oak
-  11. Spruce
-  12. Warped
+  - Acacia
+  - Bamboo
+  - Birch
+  - Cherry
+  - Crimson
+  - Dark Oak
+  - Jungle
+  - Mangrove
+  - Oak
+  - Pale Oak
+  - Poplar
+  - Spruce
+  - Warped
 
