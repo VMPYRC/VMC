@@ -194,7 +194,7 @@
 | 1 Snow Block        | 4 Snowball   |
 | 4 Snow Bricks       | 4 Snow Block |
 
-### Wool
+#### Wool
 
 | Input    | Output | Uncraft                         |
 |----------|--------|---------------------------------|
