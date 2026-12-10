@@ -121,14 +121,6 @@
 | 1 Nether Bricks   | 4 Nether Brick   | `Vanilla`, Input |
 | 1 Block of Quartz | 4 Nether Quartz  | `Vanilla`, Input |
 
-#### Snow / Ice
-
-| Input        |    Output    |     Recycle      |
-|:-------------|:------------:|:----------------:|
-| 1 Snow Block |  4 Snowball  | `Vanilla`, Input |
-| 1 Blue Ice   | 9 Packed Ice | `Vanilla`, Input |
-| 1 Packed Ice |    9 Ice     | `Vanilla`, Input |
-
 ### Dirt
 
 | Input                            |      Output      |
