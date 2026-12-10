@@ -1,0 +1,14 @@
+{
+	"type": "crafting_shapeless",
+	"group": "snow",
+	"ingredients": [
+		"snow_bricks",
+		"snow_bricks",
+		"snow_bricks",
+		"snow_bricks"
+	],
+	"result": {
+		"id": "snow_block",
+		"count": 4
+	}
+}

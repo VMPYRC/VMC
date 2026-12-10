@@ -1,0 +1,11 @@
+{
+	"type": "crafting_shapeless",
+	"group": "ice",
+	"ingredients": [
+		"packed_ice"
+	],
+	"result": {
+		"id": "ice",
+		"count": 9
+	}
+}

@@ -1,0 +1,11 @@
+{
+	"type": "crafting_shapeless",
+	"group": "snow",
+	"ingredients": [
+		"snow_block"
+	],
+	"result": {
+		"id": "snowball",
+		"count": 4
+	}
+}

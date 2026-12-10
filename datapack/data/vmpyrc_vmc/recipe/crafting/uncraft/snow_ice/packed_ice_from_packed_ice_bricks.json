@@ -1,0 +1,14 @@
+{
+	"type": "crafting_shapeless",
+	"group": "ice",
+	"ingredients": [
+		"packed_ice_bricks",
+		"packed_ice_bricks",
+		"packed_ice_bricks",
+		"packed_ice_bricks"
+	],
+	"result": {
+		"id": "packed_ice",
+		"count": 4
+	}
+}
