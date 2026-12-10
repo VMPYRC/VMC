@@ -1,0 +1,13 @@
+{
+	"type": "crafting_shapeless",
+	"group": "wool",
+	"ingredients": [
+		"magenta_carpet",
+		"magenta_carpet",
+		"magenta_carpet"
+	],
+	"result": {
+		"id": "magenta_wool",
+		"count": 2
+	}
+}

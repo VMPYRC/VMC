@@ -1,0 +1,13 @@
+{
+	"type": "crafting_shapeless",
+	"group": "wool",
+	"ingredients": [
+		"yellow_carpet",
+		"yellow_carpet",
+		"yellow_carpet"
+	],
+	"result": {
+		"id": "yellow_wool",
+		"count": 2
+	}
+}
