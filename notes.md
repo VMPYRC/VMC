@@ -7,7 +7,7 @@
 3. Right-click the `.jar` file (Example: `26.4.jar`)
 4. Extract the `.jar` file to a separate folder
 
-## Create your own crafting recipe (Datapack)
+## Create a Crafting Recipe (Datapack)
 
 1. https://crafting.thedestruc7i0n.ca/
 2. Download the .json
@@ -17,7 +17,7 @@
 6. Place .zip file in your save game's `datapacks` folder
 7. After extracting Minecraft files, recipes can be found at `26.4\data\minecraft\recipe`
 
-## Create your own resource pack
+## Create a Resource Pack
 
 1. Extract Minecraft files (see above)
 2. Find what you want to modify
