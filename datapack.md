@@ -7,7 +7,7 @@
 ## Smelting (Furnace)
 
 |      Input       |    Output    |
-| :--------------: | :----------: |
+|:----------------:|:------------:|
 | Raw Copper Block | Copper Block |
 |  Raw Gold Block  |  Gold Block  |
 |  Raw Iron Block  |  Iron Block  |
@@ -26,7 +26,7 @@
 ### Armor for Animals
 
 | Input                                 | Output                     | Recycle           |
-| ------------------------------------- | :------------------------- | :---------------- |
+|---------------------------------------|:---------------------------|:------------------|
 | `Vanilla`                             | 1 Leather Horse Armor      | 7 Leather         |
 | 5 Copper Ingot<br>1 Saddle            | 1 Copper Horse Armor       | 5 Copper Ingot    |
 | 5 Iron Ingot<br>1 Saddle              | 1 Iron Horse Armor         | 5 Iron Ingot      |
@@ -87,7 +87,7 @@
 ### Beds
 
 | Input | Output |     Recycle      |
-| :---: | :----: | :--------------: |
+|:-----:|:------:|:----------------:|
 | 1 Bed | 3 Wool | `Vanilla`, Input |
 
 - Black
@@ -110,7 +110,7 @@
 ### Block Conversions (Shapeless)
 
 | Input             | Output           |     Recycle      |
-| :---------------- | :--------------- | :--------------: |
+|:------------------|:-----------------|:----------------:|
 | 1 Amethyst Block  | 4 Amethyst Shard | `Vanilla`, Input |
 | 1 Bricks (Block)  | 4 Brick          | `Vanilla`, Input |
 | 1 Clay (Block)    | 4 Clay Ball      | `Vanilla`, Input |
@@ -124,7 +124,7 @@
 #### Snow / Ice
 
 | Input        |    Output    |     Recycle      |
-| :----------- | :----------: | :--------------: |
+|:-------------|:------------:|:----------------:|
 | 1 Snow Block |  4 Snowball  | `Vanilla`, Input |
 | 1 Blue Ice   | 9 Packed Ice | `Vanilla`, Input |
 | 1 Packed Ice |    9 Ice     | `Vanilla`, Input |
@@ -132,7 +132,7 @@
 ### Dirt
 
 | Input                            |      Output      |
-| :------------------------------- | :--------------: |
+|:---------------------------------|:----------------:|
 | 1 Wheat Seed<br>1 Dirt Block     |  1 Grass Block   |
 | 4 Hanging Root<br>1 Dirt Block   |  1 Rooted Dirt   |
 | 1 Brown Mushroom<br>1 Dirt Block |    1 Mycelium    |
@@ -143,7 +143,7 @@
 ### Dyes
 
 | Input                                       |   Output    |
-| :------------------------------------------ | :---------: |
+|:--------------------------------------------|:-----------:|
 | 1 Charcoal                                  | 1 Black Dye |
 | 1 Coal                                      | 1 Black Dye |
 | 1 Red Dye<br>1 Yellow Dye<br>1 Blue Dye<br> | 3 Brown Dye |
@@ -152,13 +152,13 @@
 ### Fuel
 
 | Input      | Output | Recycle |
-| :--------- | :----: | :-----: |
+|:-----------|:------:|:-------:|
 | 2 Charcoal | 2 Coal |  Input  |
 
 ### Fungi
 
 | Input               |         Output         |     Recycle      |
-| :------------------ | :--------------------: | :--------------: |
+|:--------------------|:----------------------:|:----------------:|
 | 4 Brown Mushroom    | 1 Brown Mushroom Block |      Input       |
 | 4 Red Mushroom      |  1 Red Mushroom Block  |      Input       |
 | 1 Nether Wart Block |     9 Nether Wart      | `Vanilla`, Input |
@@ -171,7 +171,7 @@
   - If divided by 2... 3 Iron Ingot = 8 Rail
 
 | Input                   |    Output     |     Recycle      |
-| :---------------------- | :-----------: | :--------------: |
+|:------------------------|:-------------:|:----------------:|
 | 8 Rail                  | 3 Iron Ingot  |  See Note Above  |
 | 1 Minecart              | 5 Iron Ingot  | `Vanilla`, Input |
 | 1 Minecart with Hopper  | 10 Iron Ingot |    `Vanilla`     |
@@ -208,14 +208,14 @@
 ### Ocean / Aquatic
 
 | Input                                                            |       Output       |
-| :--------------------------------------------------------------- | :----------------: |
+|:-----------------------------------------------------------------|:------------------:|
 | 4 Prismarine Shard<br>5 Prismarine Crystals<br>1 Diamond         | 1 Heart of the Sea |
 | 1 Prismarine Shard<br>3 Prismarine Crystal<br>1 Heart of the Sea |     1 Trident      |
 
 ### Powerful / Endgame
 
 | Input                                                                                  |          Output          |
-| :------------------------------------------------------------------------------------- | :----------------------: |
+|:---------------------------------------------------------------------------------------|:------------------------:|
 | 1 End Rod<br>1 Nether Star<br>6 Phantom Membrane                                       |         1 Elytra         |
 | 8 Gold Block<br>1 Golden Apple                                                         | 1 Enchanted Golden Apple |
 | 2 Emerald Block<br>1 Eye of Ender<br>3 Gold Block<br>1 Diamond Block<br>2 Blaze Powder |    1 Totem of Undying    |
@@ -223,7 +223,7 @@
 ### Uncategorized
 
 | Input                                               | Output              |     Recycle      |
-| :-------------------------------------------------- | :------------------ | :--------------: |
+|:----------------------------------------------------|:--------------------|:----------------:|
 | 1 Lava Bucket<br>1 Water Bucket                     | 1 Obsidian          |                  |
 | 1 Ghast Tear<br>8 Obsidian                          | 8 Crying Obsidian   |                  |
 | 1 Blackstone<br>4 Gold Nugget                       | 1 Gilded Blackstone |                  |
@@ -236,3 +236,4 @@
 | 9 String                                            | 1 Cobweb            |      Input       |
 | 1 Rabbit Hide<br>1 String                           | 1 Bundle            |                  |
 | 1 Honey Block<br>1 Piston                           | 1 Sticky Piston     |                  |
+| 4 Straw Bed                                         | 3 Hay Block         | `Vanilla`, Input |
