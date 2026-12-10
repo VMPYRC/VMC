@@ -107,20 +107,6 @@
 - White
 - Yellow
 
-### Block Conversions (Shapeless)
-
-| Input             | Output           |     Recycle      |
-|:------------------|:-----------------|:----------------:|
-| 1 Amethyst Block  | 4 Amethyst Shard | `Vanilla`, Input |
-| 1 Bricks (Block)  | 4 Brick          | `Vanilla`, Input |
-| 1 Clay (Block)    | 4 Clay Ball      | `Vanilla`, Input |
-| 1 Glowstone       | 4 Glowstone Dust | `Vanilla`, Input |
-| 1 Honeycomb Block | 4 Honeycomb      | `Vanilla`, Input |
-| 1 Magma Block     | 4 Magma Cream    | `Vanilla`, Input |
-| 1 Melon           | 9 Melon Slice    | `Vanilla`, Input |
-| 1 Nether Bricks   | 4 Nether Brick   | `Vanilla`, Input |
-| 1 Block of Quartz | 4 Nether Quartz  | `Vanilla`, Input |
-
 ### Dirt
 
 | Input                            |      Output      |
@@ -187,18 +173,34 @@
 
 ### Uncategorized
 
-| Input                                               | Output              |     Recycle      |
-|:----------------------------------------------------|:--------------------|:----------------:|
-| 1 Lava Bucket<br>1 Water Bucket                     | 1 Obsidian          |                  |
-| 1 Ghast Tear<br>8 Obsidian                          | 8 Crying Obsidian   |                  |
-| 1 Blackstone<br>4 Gold Nugget                       | 1 Gilded Blackstone |                  |
-| 1 Stick<br>6 Stone<br>1 Gold Ingot<br>1 Gold Nugget | 1 Bell              |                  |
-| 1 Beetroot Soup                                     | 1 Bowl              |                  |
-| 1 Rabbit Stew                                       | 1 Bowl              |                  |
-| 3 Bone Meal                                         | 1 Bone              | `Vanilla`, Input |
-| 9 Gravel                                            | 1 Flint             |                  |
-| 1 Filled Map                                        | 1 Map (Empty)       |                  |
-| 9 String                                            | 1 Cobweb            |      Input       |
-| 1 Rabbit Hide<br>1 String                           | 1 Bundle            |                  |
-| 1 Honey Block<br>1 Piston                           | 1 Sticky Piston     |                  |
-| 4 Straw Bed                                         | 3 Hay Block         | `Vanilla`, Input |
+| Input                                               | Output              | Recycle |
+|:----------------------------------------------------|:--------------------|:-------:|
+| 1 Lava Bucket<br>1 Water Bucket                     | 1 Obsidian          |         |
+| 1 Ghast Tear<br>8 Obsidian                          | 8 Crying Obsidian   |         |
+| 1 Blackstone<br>4 Gold Nugget                       | 1 Gilded Blackstone |         |
+| 1 Stick<br>6 Stone<br>1 Gold Ingot<br>1 Gold Nugget | 1 Bell              |         |
+| 1 Beetroot Soup                                     | 1 Bowl              |         |
+| 1 Rabbit Stew                                       | 1 Bowl              |         |
+| 9 Gravel                                            | 1 Flint             |         |
+| 1 Filled Map                                        | 1 Map (Empty)       |         |
+| 9 String                                            | 1 Cobweb            |  Input  |
+| 1 Rabbit Hide<br>1 String                           | 1 Bundle            |         |
+| 1 Honey Block<br>1 Piston                           | 1 Sticky Piston     |         |
+
+### Uncraft
+
+- Vanilla recipes that can now be un-crafted
+
+| Input             | Output           |
+|:------------------|:-----------------|
+| 1 Amethyst Block  | 4 Amethyst Shard |
+| 1 Block of Quartz | 4 Nether Quartz  |
+| 1 Bricks (Block)  | 4 Brick          |
+| 1 Clay (Block)    | 4 Clay Ball      |
+| 1 Glowstone       | 4 Glowstone Dust |
+| 1 Honeycomb Block | 4 Honeycomb      |
+| 1 Magma Block     | 4 Magma Cream    |
+| 1 Melon           | 9 Melon Slice    |
+| 1 Nether Bricks   | 4 Nether Brick   |
+| 3 Bone Meal       | 1 Bone           |
+| 4 Straw Bed       | 3 Hay Block      |
