@@ -184,6 +184,16 @@
 | 3 Moss Carpet      | 2 Moss Block      |
 | 3 Pale Moss Carpet | 2 Pale Moss Block |
 
+#### Snow / Ice
+
+| Input               | Output       |
+|---------------------|--------------|
+| 1 Packed Ice        | 9 Ice        |
+| 4 Packed Ice Bricks | 4 Packed Ice |
+| 1 Blue Ice          | 9 Packed Ice |
+| 1 Snow Block        | 4 Snowball   |
+| 4 Snow Bricks       | 4 Snow Block |
+
 ### Wool
 
 | Input    | Output | Uncraft                         |
