@@ -9,13 +9,14 @@
 
 ## Create a Crafting Recipe (Datapack)
 
-1. https://crafting.thedestruc7i0n.ca/
-2. Download the .json
-3. Rename the file
-4. Place in appropriate folder
-5. Add to .zip file: `data` folder, `pack.png`, and `pack.mcmeta`
-6. Place .zip file in your save game's `datapacks` folder
-7. After extracting Minecraft files, recipes can be found at `26.4\data\minecraft\recipe`
+1. Extracting Minecraft files (see above)
+2. Vanilla recipes can be found at `26.4\data\minecraft\recipe`
+3. https://crafting.thedestruc7i0n.ca/
+4. Download the .json
+5. Rename the file
+6. Create new folders: `data\name_modname\recipe`
+7. Create a .zip file including these: `data` folder, `pack.png`, and `pack.mcmeta`
+8. Place .zip file in your save game's `datapacks` folder
 
 ## Create a Resource Pack
 
