@@ -1,40 +1,39 @@
 # Datapack Changes
 
-- Added a bunch of new recipes for
+- Added recipes for
   - Smelting (Furnace)
   - Crafting (Crafting Table)
 
 ## Smelting (Furnace)
 
-|      Input       |    Output    |
-|:----------------:|:------------:|
+| Input            | Output       |
+|------------------|--------------|
 | Raw Copper Block | Copper Block |
-|  Raw Gold Block  |  Gold Block  |
-|  Raw Iron Block  |  Iron Block  |
-|   Rotten Flesh   |   Leather    |
+| Raw Gold Block   | Gold Block   |
+| Raw Iron Block   | Iron Block   |
+| Rotten Flesh     | Leather      |
 
 ## Crafting (Crafting Table)
 
 - `Input` = the items you put into the crafting table
 - `Output` = the crafted items you receive
-- `Recycle` = `Output` items that can convert back to the original `Input` materials
+- `Uncraft` = `Output` items that can (mostly) convert back to the `Input` items
 - `Vanilla` = Recipe available in Vanilla
-- `Vanilla`, Input = Recipe available in Vanilla, see the Input column
 - Plural items are listed as singular
   - 5 Iron Ingots -> 5 Iron Ingot
 
 ### Armor for Animals
 
-| Input                                 | Output                     | Recycle           |
+| Input                                 | Output                     | Uncraft           |
 |---------------------------------------|:---------------------------|:------------------|
-| `Vanilla`                             | 1 Leather Horse Armor      | 7 Leather         |
+| `Vanilla`: 7 Leather                  | 1 Leather Horse Armor      | 7 Leather         |
 | 5 Copper Ingot<br>1 Saddle            | 1 Copper Horse Armor       | 5 Copper Ingot    |
 | 5 Iron Ingot<br>1 Saddle              | 1 Iron Horse Armor         | 5 Iron Ingot      |
 | 5 Gold Ingot<br>1 Saddle              | 1 Golden Horse Armor       | 5 Gold Ingot      |
 | 5 Diamond<br>1 Saddle                 | 1 Diamond Horse Armor      | 5 Diamond         |
 | 5 Netherite Ingot<br>1 Saddle         | 1 Netherite Horse Armor    | 5 Netherite Ingot |
-| `Vanilla`                             | 1 Saddle                   | 3 Leather         |
-| `Vanilla`                             | 1 Wolf Armor               | 6 Armadillo Scute |
+| `Vanilla`: 3 Leather, 1 Iron Ingot    | 1 Saddle                   | 3 Leather         |
+| `Vanilla`: 6 Armadillo Scute          | 1 Wolf Armor               | 6 Armadillo Scute |
 | 8 Copper Ingot<br>1 Nautilus Shell    | 1 Copper Nautilus Armor    | 8 Copper Ingot    |
 | 8 Iron Ingot<br>1 Nautilus Shell      | 1 Iron Nautilus Armor      | 8 Iron Ingot      |
 | 8 Gold Ingot<br>1 Nautilus Shell      | 1 Gold Nautilus Armor      | 8 Gold Ingot      |
@@ -53,7 +52,7 @@
   - Copper Armor = Copper Ingot
   - Iron Armor = Iron Ingot
   - Golden Armor = Gold Ingot
-  - Chainmail Armor = Iron Chain (Recycle included)
+  - Chainmail Armor = Iron Chain (Uncraft included)
   - Diamond Armor = Diamond
 - 1 Turtle Helmet = 5 Turtle Scute
 
@@ -86,9 +85,9 @@
 
 ### Beds
 
-| Input | Output |     Recycle      |
-|:-----:|:------:|:----------------:|
-| 1 Bed | 3 Wool | `Vanilla`, Input |
+| Input | Output |           Uncraft           |
+|:-----:|:------:|:---------------------------:|
+| 1 Bed | 3 Wool | `Vanilla`: 3 Wool, 3 Planks |
 
 - Black
 - Blue
@@ -106,20 +105,6 @@
 - Red
 - White
 - Yellow
-
-### Block Conversions (Shapeless)
-
-| Input             | Output           |     Recycle      |
-|:------------------|:-----------------|:----------------:|
-| 1 Amethyst Block  | 4 Amethyst Shard | `Vanilla`, Input |
-| 1 Bricks (Block)  | 4 Brick          | `Vanilla`, Input |
-| 1 Clay (Block)    | 4 Clay Ball      | `Vanilla`, Input |
-| 1 Glowstone       | 4 Glowstone Dust | `Vanilla`, Input |
-| 1 Honeycomb Block | 4 Honeycomb      | `Vanilla`, Input |
-| 1 Magma Block     | 4 Magma Cream    | `Vanilla`, Input |
-| 1 Melon           | 9 Melon Slice    | `Vanilla`, Input |
-| 1 Nether Bricks   | 4 Nether Brick   | `Vanilla`, Input |
-| 1 Block of Quartz | 4 Nether Quartz  | `Vanilla`, Input |
 
 ### Dirt
 
@@ -143,32 +128,33 @@
 
 ### Fuel
 
-| Input      | Output | Recycle |
+| Input      | Output | Uncraft |
 |:-----------|:------:|:-------:|
 | 2 Charcoal | 2 Coal |  Input  |
 
 ### Fungi
 
-| Input               |         Output         |     Recycle      |
-|:--------------------|:----------------------:|:----------------:|
-| 4 Brown Mushroom    | 1 Brown Mushroom Block |      Input       |
-| 4 Red Mushroom      |  1 Red Mushroom Block  |      Input       |
-| 1 Nether Wart Block |     9 Nether Wart      | `Vanilla`, Input |
+| Input               |         Output         |            Uncraft             |
+|:--------------------|:----------------------:|:------------------------------:|
+| 4 Brown Mushroom    | 1 Brown Mushroom Block |             Input              |
+| 4 Red Mushroom      |  1 Red Mushroom Block  |             Input              |
+| 1 Nether Wart Block |     9 Nether Wart      | `Vanilla`: 1 Nether Wart Block |
 
 ### Minecart + Rails
 
 - Note on the Rail recipe:
   - Original Recipe to create Rail
     - 6 Iron Ingot + 1 Stick = 16 Rail
-  - If divided by 2... 3 Iron Ingot = 8 Rail
+  - If divided by 2
+    - 3 Iron Ingot = 8 Rail
 
-| Input                   |    Output     |     Recycle      |
-|:------------------------|:-------------:|:----------------:|
-| 8 Rail                  | 3 Iron Ingot  |  See Note Above  |
-| 1 Minecart              | 5 Iron Ingot  | `Vanilla`, Input |
-| 1 Minecart with Hopper  | 10 Iron Ingot |    `Vanilla`     |
-| 1 Minecart with Chest   |  1 Minecart   |    `Vanilla`     |
-| 1 Minecart with Furnace |  1 Minecart   |    `Vanilla`     |
+| Input                   |    Output     | Uncraft                                                                |
+|:------------------------|:-------------:|:-----------------------------------------------------------------------|
+| 8 Rail                  | 3 Iron Ingot  | See Note Above                                                         |
+| 1 Minecart              | 5 Iron Ingot  | `Vanilla`: 5 Iron Ingot                                                |
+| 1 Minecart with Hopper  | 10 Iron Ingot | `Vanilla`: 1 Hopper (5 Iron Ingot, 1 Chest), 1 Minecart (5 Iron Ingot) |
+| 1 Minecart with Chest   |  1 Minecart   | `Vanilla`: 1 Chest, 1 Minecart                                         |
+| 1 Minecart with Furnace |  1 Minecart   | `Vanilla`: 1 Furnace (8 Stone-tier blocks), 1 Minecart                 |
 
 ### Ocean / Aquatic
 
@@ -187,18 +173,34 @@
 
 ### Uncategorized
 
-| Input                                               | Output              |     Recycle      |
-|:----------------------------------------------------|:--------------------|:----------------:|
-| 1 Lava Bucket<br>1 Water Bucket                     | 1 Obsidian          |                  |
-| 1 Ghast Tear<br>8 Obsidian                          | 8 Crying Obsidian   |                  |
-| 1 Blackstone<br>4 Gold Nugget                       | 1 Gilded Blackstone |                  |
-| 1 Stick<br>6 Stone<br>1 Gold Ingot<br>1 Gold Nugget | 1 Bell              |                  |
-| 1 Beetroot Soup                                     | 1 Bowl              |                  |
-| 1 Rabbit Stew                                       | 1 Bowl              |                  |
-| 3 Bone Meal                                         | 1 Bone              | `Vanilla`, Input |
-| 9 Gravel                                            | 1 Flint             |                  |
-| 1 Filled Map                                        | 1 Map (Empty)       |                  |
-| 9 String                                            | 1 Cobweb            |      Input       |
-| 1 Rabbit Hide<br>1 String                           | 1 Bundle            |                  |
-| 1 Honey Block<br>1 Piston                           | 1 Sticky Piston     |                  |
-| 4 Straw Bed                                         | 3 Hay Block         | `Vanilla`, Input |
+| Input                                               | Output              | Uncraft |
+|:----------------------------------------------------|:--------------------|:-------:|
+| 1 Lava Bucket<br>1 Water Bucket                     | 1 Obsidian          |         |
+| 1 Ghast Tear<br>8 Obsidian                          | 8 Crying Obsidian   |         |
+| 1 Blackstone<br>4 Gold Nugget                       | 1 Gilded Blackstone |         |
+| 1 Stick<br>6 Stone<br>1 Gold Ingot<br>1 Gold Nugget | 1 Bell              |         |
+| 1 Beetroot Soup                                     | 1 Bowl              |         |
+| 1 Rabbit Stew                                       | 1 Bowl              |         |
+| 9 Gravel                                            | 1 Flint             |         |
+| 1 Filled Map                                        | 1 Map (Empty)       |         |
+| 9 String                                            | 1 Cobweb            |  Input  |
+| 1 Rabbit Hide<br>1 String                           | 1 Bundle            |         |
+| 1 Honey Block<br>1 Piston                           | 1 Sticky Piston     |         |
+
+### Uncraft
+
+- Vanilla recipes that can now be un-crafted
+
+| Input             | Output           |
+|:------------------|:-----------------|
+| 1 Amethyst Block  | 4 Amethyst Shard |
+| 1 Block of Quartz | 4 Nether Quartz  |
+| 1 Bricks (Block)  | 4 Brick          |
+| 1 Clay (Block)    | 4 Clay Ball      |
+| 1 Glowstone       | 4 Glowstone Dust |
+| 1 Honeycomb Block | 4 Honeycomb      |
+| 1 Magma Block     | 4 Magma Cream    |
+| 1 Melon           | 9 Melon Slice    |
+| 1 Nether Bricks   | 4 Nether Brick   |
+| 3 Bone Meal       | 1 Bone           |
+| 4 Straw Bed       | 3 Hay Block      |
