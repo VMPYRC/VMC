@@ -83,30 +83,6 @@
   - Diamond Tools = Diamond
 - 1 Flint and Steel = 1 Iron Ingot
 
-### Beds
-
-| Input    | Output | Uncraft                         |
-|----------|--------|---------------------------------|
-| 1 Bed    | 3 Wool | `Vanilla` Bed: 3 Wool, 3 Planks |
-| 3 Carpet | 2 Wool | `Vanilla` 2 Wool = 3 Carpet     |
-
-- Black
-- Blue
-- Brown
-- Cyan
-- Gray
-- Green
-- Light Blue
-- Light Gray
-- Lime
-- Magenta
-- Orange
-- Pink
-- Purple
-- Red
-- White
-- Yellow
-
 ### Dirt
 
 | Input                            |      Output      |
@@ -205,3 +181,27 @@
 | 1 Nether Bricks   | 4 Nether Brick   |
 | 3 Bone Meal       | 1 Bone           |
 | 4 Straw Bed       | 3 Hay Block      |
+
+### Wool
+
+| Input    | Output | Uncraft                         |
+|----------|--------|---------------------------------|
+| 1 Bed    | 3 Wool | `Vanilla` Bed: 3 Wool, 3 Planks |
+| 3 Carpet | 2 Wool | `Vanilla` 2 Wool = 3 Carpet     |
+
+- Black
+- Blue
+- Brown
+- Cyan
+- Gray
+- Green
+- Light Blue
+- Light Gray
+- Lime
+- Magenta
+- Orange
+- Pink
+- Purple
+- Red
+- White
+- Yellow
