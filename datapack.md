@@ -85,9 +85,10 @@
 
 ### Beds
 
-| Input | Output |           Uncraft           |
-|:-----:|:------:|:---------------------------:|
-| 1 Bed | 3 Wool | `Vanilla`: 3 Wool, 3 Planks |
+| Input    | Output | Uncraft                         |
+|----------|--------|---------------------------------|
+| 1 Bed    | 3 Wool | `Vanilla` Bed: 3 Wool, 3 Planks |
+| 3 Carpet | 2 Wool | `Vanilla` 2 Wool = 3 Carpet     |
 
 - Black
 - Blue

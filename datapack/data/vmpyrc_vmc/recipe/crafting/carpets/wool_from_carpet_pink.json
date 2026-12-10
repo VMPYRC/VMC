@@ -1,0 +1,13 @@
+{
+	"type": "crafting_shapeless",
+	"group": "wool",
+	"ingredients": [
+		"pink_carpet",
+		"pink_carpet",
+		"pink_carpet"
+	],
+	"result": {
+		"id": "pink_wool",
+		"count": 2
+	}
+}

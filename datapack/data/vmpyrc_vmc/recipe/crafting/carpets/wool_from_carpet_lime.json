@@ -1,0 +1,13 @@
+{
+	"type": "crafting_shapeless",
+	"group": "wool",
+	"ingredients": [
+		"lime_carpet",
+		"lime_carpet",
+		"lime_carpet"
+	],
+	"result": {
+		"id": "lime_wool",
+		"count": 2
+	}
+}
