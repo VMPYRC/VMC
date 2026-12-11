@@ -1,0 +1,11 @@
+{
+	"type": "crafting_shapeless",
+	"group": "gold_ingot",
+	"ingredients": [
+		"golden_throwing_disc"
+	],
+	"result": {
+		"id": "gold_ingot",
+		"count": 4
+	}
+}

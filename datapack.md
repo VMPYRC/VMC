@@ -74,6 +74,7 @@
   - 1 = Shovel
   - 1 = Spear
   - 2 = Sword
+  - 4 = Throwing Disc
 - Tools
   - Wooden Tools = Sticks (See example above)
   - Stone Tools = Cobblestone
@@ -81,6 +82,7 @@
   - Iron Tools = Iron Ingot
   - Golden Tools = Gold Ingot
   - Diamond Tools = Diamond
+  - NOT INCLUDED: NETHERITE
 - 1 Flint and Steel = 1 Iron Ingot
 
 ### Dirt

@@ -1,0 +1,11 @@
+{
+	"type": "crafting_shapeless",
+	"group": "iron_ingot",
+	"ingredients": [
+		"iron_throwing_disc"
+	],
+	"result": {
+		"id": "iron_ingot",
+		"count": 4
+	}
+}

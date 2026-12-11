@@ -1,0 +1,11 @@
+{
+	"type": "crafting_shapeless",
+	"group": "diamond",
+	"ingredients": [
+		"diamond_throwing_disc"
+	],
+	"result": {
+		"id": "diamond",
+		"count": 4
+	}
+}
